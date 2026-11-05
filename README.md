@@ -1,6 +1,6 @@
 # 👋 Hey, I'm Athar Hussain
 
-### `Data Scientist` · `Machine Learning Engineer` · `AI Engineer`
+### AI Engineer · Machine Learning Engineer · Data Scientist
 
 <p align="left">
   <a href="https://github.com/ATHAR-HUSSAIN-2910">
@@ -10,76 +10,60 @@
     <img src="https://img.shields.io/badge/LinkedIn-Athar%20Hussain-0A66C2?style=for-the-badge&logo=linkedin" />
   </a>
   <a href="https://athar-hussain-2910.github.io/">
-    <img src="https://img.shields.io/badge/Portfolio-Visit-6C63FF?style=for-the-badge&logo=googlechrome" />
+    <img src="https://img.shields.io/badge/Portfolio-Explore-6C63FF?style=for-the-badge&logo=googlechrome" />
   </a>
 </p>
 
-> **I don't just train models. I build systems around them.**
+> **I don't just train models. I build intelligent systems around them.**
 
-I'm a Computer Science undergraduate focused on **Data Science, Machine Learning, Deep Learning, and Generative AI**.
+I'm a Computer Science undergraduate focused on **Machine Learning, Deep Learning, Generative AI, and AI Engineering**.
 
-My learning journey started with data analysis and classical machine learning and has progressively moved toward **PyTorch, Transformers, Retrieval-Augmented Generation, LLM applications, and AI engineering**.
+My journey started with Python, data analysis, and classical machine learning. Over time, I've expanded my work into PyTorch, neural networks, semantic search, Retrieval-Augmented Generation (RAG), and agentic AI applications.
 
-I enjoy understanding **what happens behind the abstraction** — from preprocessing and optimization to neural networks, vector retrieval, and LLM-powered applications.
+I enjoy understanding what happens behind the abstraction — from data preprocessing and model optimization to vector retrieval, LLM orchestration, and building complete AI applications.
+
+My goal is to develop AI systems that solve practical problems through a combination of machine learning, software engineering, and intelligent automation.
 
 ---
 
-## 🧠 What I'm Building Toward
+## 🧠 My Technical Focus
 
-```text
-                    ┌──────────────────────────┐
-                    │       AI ENGINEERING     │
-                    └────────────┬─────────────┘
-                                 │
-               ┌─────────────────┼─────────────────┐
-               ▼                 ▼                 ▼
-            ML / DL             RAG              LLMs
-               │                 │                 │
-               ▼                 ▼                 ▼
-         PyTorch / sklearn   FAISS / Embeddings   Transformers
-               │                 │                 │
-               └─────────────────┼─────────────────┘
-                                 ▼
-                        Production AI Systems
-```
+I'm particularly interested in the following areas:
 
-### My current technical direction
+- **Machine Learning:** Classification, Regression, Clustering, Ensemble Learning.
+- **Deep Learning:** Artificial Neural Networks, CNNs, PyTorch.
+- **NLP:** Embeddings, Attention, Transformers, Semantic Search.
+- **Generative AI:** LLM Applications, Retrieval-Augmented Generation.
+- **Agentic AI:** LangGraph, Stateful Workflows, Tool Integration.
+- **AI Engineering:** Retrieval Pipelines, Model Deployment, Application Development.
+- **ML Engineering:** Experimentation, Evaluation, Hyperparameter Optimization.
 
-**Data → Machine Learning → Deep Learning → NLP → Transformers → RAG → LLM Applications → MLOps**
+My current technical direction:
 
-I'm particularly interested in building AI systems that combine:
-
-* 🧠 Machine Learning
-* 🔥 Deep Learning with PyTorch
-* 🤗 Transformers
-* 🔎 Semantic Search & Vector Retrieval
-* 📚 Retrieval-Augmented Generation
-* 🦙 LLM Applications
-* 🚀 Model Deployment
-* ⚙️ MLOps & Production Workflows
+**Data Science → Machine Learning → Deep Learning → NLP → Transformers → RAG → Agentic AI → Production AI Systems**
 
 ---
 
 # ⚡ Tech Stack
 
-### Programming & Data
+### Programming & Data Analysis
 
 <p>
-<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/>
-<img src="https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white"/>
-<img src="https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white"/>
-<img src="https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/>
+  <img src="https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white"/>
+  <img src="https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white"/>
 </p>
 
 ### Machine Learning
 
 <p>
-<img src="https://img.shields.io/badge/Scikit--Learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white"/>
-<img src="https://img.shields.io/badge/XGBoost-EC4E20?style=flat-square"/>
-<img src="https://img.shields.io/badge/SHAP-000000?style=flat-square"/>
+  <img src="https://img.shields.io/badge/Scikit--Learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white"/>
+  <img src="https://img.shields.io/badge/XGBoost-EC4E20?style=flat-square"/>
+  <img src="https://img.shields.io/badge/SHAP-000000?style=flat-square"/>
 </p>
 
-**Algorithms & concepts**
+**Algorithms & Concepts**
 
 `Linear Regression` · `Logistic Regression` · `Decision Trees` · `Random Forest` · `Bagging` · `AdaBoost` · `Gradient Boosting` · `XGBoost` · `K-Means`
 
@@ -87,396 +71,454 @@ I'm particularly interested in building AI systems that combine:
 
 `Feature Engineering` · `Pipelines` · `ColumnTransformer` · `Cross Validation` · `GridSearchCV` · `RandomizedSearchCV` · `Optuna` · `Early Stopping` · `Threshold Optimization` · `Data Leakage Prevention`
 
----
-
-### Deep Learning & NLP
+### Deep Learning & Computer Vision
 
 <p>
-<img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white"/>
-<img src="https://img.shields.io/badge/Hugging%20Face-FFD21E?style=flat-square&logo=huggingface&logoColor=black"/>
+  <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Torchvision-EE4C2C?style=flat-square"/>
 </p>
 
-`ANN` · `CNN` · `Transformers` · `Attention` · `Self-Attention` · `Embeddings` · `NLP`
+`Artificial Neural Networks` · `Convolutional Neural Networks` · `Backpropagation` · `Optimizers` · `Batch Normalization` · `Dropout` · `Data Augmentation`
 
----
-
-### Generative AI / RAG
-
-`RAG` · `FAISS` · `Sentence Transformers` · `Semantic Search` · `Vector Retrieval` · `Groq LLM` · `LangChain Core` · `Conversational Retrieval`
-
----
-
-### Deployment & Tools
+### NLP & Transformers
 
 <p>
-<img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white"/>
-<img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white"/>
-<img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white"/>
-<img src="https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white"/>
-<img src="https://img.shields.io/badge/VS%20Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Hugging%20Face-FFD21E?style=flat-square&logo=huggingface&logoColor=black"/>
+</p>
+
+`NLP` · `Embeddings` · `Attention` · `Self-Attention` · `Transformer Architecture` · `BERT Concepts`
+
+### Generative AI & Agentic AI
+
+<p>
+  <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=chainlink&logoColor=white"/>
+  <img src="https://img.shields.io/badge/LangGraph-1C3C3C?style=flat-square"/>
+  <img src="https://img.shields.io/badge/FAISS-0467DF?style=flat-square"/>
+  <img src="https://img.shields.io/badge/Groq-F55036?style=flat-square"/>
+</p>
+
+`Retrieval-Augmented Generation` · `FAISS` · `Sentence Transformers` · `Semantic Search` · `Vector Retrieval` · `Conversational Retrieval` · `LLM Applications` · `Agentic Workflows` · `State Management` · `Tool Integration`
+
+### Deployment & Development Tools
+
+<p>
+  <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white"/>
+  <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white"/>
+  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white"/>
+  <img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white"/>
+  <img src="https://img.shields.io/badge/VS%20Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white"/>
 </p>
 
 ---
 
 # 🚀 Featured Projects
 
-> **Not just notebooks. Real end-to-end projects with experiments, evaluation, and deployment.**
+> **11 end-to-end projects across Machine Learning, Deep Learning, Data Analytics, RAG, and Agentic AI.**
 
-<table>
-<tr>
-<td width="50%">
+## ⭐ 1. ShopAssist AI — Agentic Customer Support
 
-## 🤖 ML RAG Assistant
+An AI-powered customer support agent built using **LangGraph, LangChain, and Groq**.
 
-A conversational **Retrieval-Augmented Generation** application for Machine Learning knowledge.
+Unlike a conventional chatbot, ShopAssist uses a stateful agentic workflow to understand customer intent, retrieve company policies, execute database operations, maintain conversation memory, and escalate unsupported requests.
 
-**Built with**
+**Tech Stack:** `Python` `LangGraph` `LangChain` `RAG` `FAISS` `PostgreSQL` `Groq` `Streamlit`
 
-`FAISS` `Sentence Transformers` `Groq` `LangChain` `Streamlit`
+**Key Engineering Highlights:**
+- Stateful agentic workflow with conditional routing.
+- RAG-based company policy retrieval.
+- PostgreSQL order database integration.
+- Persistent conversation memory using PostgreSQL checkpointer.
+- Business rules and safety checks implemented in Python.
+- Confirmation-based actions and human escalation.
+- 28-case evaluation suite with a **100% pass rate**.
 
-**Highlights**
+🔗 [GitHub Repository](https://github.com/ATHAR-HUSSAIN-2910/Shop-assist-ai-agent) | [Live Application](https://athars-shop-assist-ai-agent.streamlit.app/)
 
-* Semantic document retrieval
-* Vector similarity search
-* Conversational follow-up questions
-* Source/topic-aware responses
-* Out-of-knowledge-base handling
+## ⭐ 2. Machine Learning RAG Assistant
 
-🔗 **[Live Application](https://athars-ml-rag-application.streamlit.app/)**
+A conversational Retrieval-Augmented Generation application that answers questions about Machine Learning using a custom knowledge base.
 
-🔗 **[Source Code](https://github.com/ATHAR-HUSSAIN-2910/machine-learning-rag)**
+Combines semantic search, vector retrieval, conversational question rewriting, and LLM-generated responses.
 
-</td>
+**Tech Stack:** `Python` `FAISS` `Sentence Transformers` `Groq` `LangChain` `Streamlit`
 
-<td width="50%">
+**Key Engineering Highlights:**
+- Semantic retrieval using FAISS.
+- Sentence Transformer embeddings (`all-MiniLM-L6-v2`).
+- Structure-aware, topic-based document chunking.
+- Conversational follow-up question rewriting.
+- Source and topic-aware responses.
+- Out-of-knowledge-base handling.
 
-## 🧠 Diabetes Prediction — PyTorch
+**Evaluation:**
+- Easy evaluation: 100% Hit@3.
+- Hard evaluation: 85% Hit@3.
+- False positive rate: 0% in both evaluation sets.
 
-End-to-end binary classification using a custom **Artificial Neural Network**.
+🔗 [GitHub Repository](https://github.com/ATHAR-HUSSAIN-2910/machine-learning-rag) | [Live Application](https://athars-ml-rag-application.streamlit.app/)
 
-**Built with**
+## ⭐ 3. Diabetes Prediction Using PyTorch ANN
 
-`PyTorch` `Optuna` `Scikit-Learn` `Streamlit`
+An end-to-end Deep Learning project using a custom Artificial Neural Network to predict diabetes from health-related, lifestyle, and demographic indicators.
 
-**Results**
+**Tech Stack:** `PyTorch` `ANN` `Optuna` `Scikit-Learn` `Pandas` `Streamlit`
 
-* ROC-AUC: **0.8298**
-* Recall: **89.36%**
-* F1 Score: **77.57%**
-* Optimized decision threshold: **0.40**
+**Key Engineering Highlights:**
+- Leakage-safe preprocessing.
+- Custom PyTorch Dataset and DataLoader.
+- ANN architecture development.
+- Optuna hyperparameter optimization.
+- Early stopping.
+- Decision threshold optimization.
+- Model evaluation and artifact saving.
 
-**Engineering**
+**Results:**
 
-* Leakage-safe preprocessing
-* DataLoader pipeline
-* Hyperparameter optimization
-* Early stopping
+| Metric | Result |
+|---|---:|
+| ROC-AUC | 0.8298 |
+| Recall | 89.36% |
+| F1 Score | 77.57% |
+| Optimized Threshold | 0.40 |
 
-🔗 **[Live Application](https://athars-diabetes-ann-pytorch.streamlit.app/)**
+🔗 [GitHub Repository](https://github.com/ATHAR-HUSSAIN-2910/diabetes-ann-pytorch) | [Live Application](https://athars-diabetes-ann-pytorch.streamlit.app/)
 
-🔗 **[Source Code](https://github.com/ATHAR-HUSSAIN-2910/diabetes-ann-pytorch)**
+## ⭐ 4. CIFAR-10 CNN Classification
 
-</td>
-</tr>
+A computer vision project implementing a custom Convolutional Neural Network using PyTorch for 10-class image classification.
 
-<tr>
-<td width="50%">
+**Tech Stack:** `PyTorch` `CNN` `Torchvision` `Optuna` `Computer Vision`
 
-## 🖼️ CIFAR-10 CNN
+**Key Engineering Highlights:**
+- Custom CNN architecture.
+- Data preprocessing and augmentation.
+- Batch Normalization and Dropout.
+- Optuna hyperparameter optimization.
+- Training and validation monitoring.
+- Confusion matrix and misclassification analysis.
+- CPU-compatible training pipeline.
 
-Custom convolutional neural network for **10-class image classification**.
+**Results:**
 
-**Built with**
+| Metric | Result |
+|---|---:|
+| Test Accuracy | 77.22% |
+| Macro F1 Score | 0.7719 |
 
-`PyTorch` `CNN` `Optuna` `Torchvision`
+🔗 [GitHub Repository](https://github.com/ATHAR-HUSSAIN-2910/cifar10-cnn-pytorch)
 
-**Results**
+## ⭐ 5. Customer Churn Prediction
 
-* Test Accuracy: **77.22%**
-* Macro F1: **0.7719**
+An end-to-end Machine Learning application for predicting customer churn in the telecom industry.
 
-**Engineering**
+Compared multiple classification algorithms and used SHAP to understand the factors influencing predictions.
 
-* Data augmentation
-* Train/validation split
-* Hyperparameter tuning
-* CPU-compatible training pipeline
+**Tech Stack:** `Python` `XGBoost` `Scikit-Learn` `SHAP` `Pandas` `Streamlit`
 
-🔗 **[Source Code](https://github.com/ATHAR-HUSSAIN-2910/cifar10-cnn-pytorch)**
+**Key Engineering Highlights:**
+- Multiple classification model comparisons.
+- Feature engineering and preprocessing.
+- Hyperparameter optimization.
+- Tuned XGBoost model.
+- SHAP-based model explainability.
+- Interactive Streamlit deployment.
 
-</td>
+**Results:**
 
-<td width="50%">
+| Metric | Result |
+|---|---:|
+| Accuracy | 79.7% |
+| ROC-AUC | 0.848 |
 
-## 📉 Customer Churn Prediction
+🔗 [GitHub Repository](https://github.com/ATHAR-HUSSAIN-2910/Customer-Churn-Prediction) | [Live Application](https://athars-customer-churn-prediction.streamlit.app/)
 
-End-to-end customer churn prediction using **XGBoost**.
+## ⭐ 6. House Price Prediction
 
-**Built with**
+An end-to-end regression project comparing multiple Machine Learning algorithms to predict residential house prices.
 
-`XGBoost` `Scikit-Learn` `SHAP` `Streamlit`
+**Tech Stack:** `Python` `Scikit-Learn` `Pandas` `NumPy` `Streamlit`
 
-**Results**
+**Key Engineering Highlights:**
+- Feature engineering.
+- Pipeline and ColumnTransformer architecture.
+- Linear Regression, Ridge, Lasso, and Elastic Net comparison.
+- Cross-validation.
+- Hyperparameter tuning.
+- Model evaluation using R², MAE, and RMSE.
 
-* Accuracy: **79.7%**
-* ROC-AUC: **0.848**
+**Result:**
+- Best Model: Tuned Lasso Regression.
+- R² Score: **0.823**
 
-**Engineering**
-
-* Feature preprocessing
-* Hyperparameter tuning
-* Model interpretation with SHAP
-* Interactive prediction interface
-
-🔗 **[Live Application](https://athars-customer-churn-prediction.streamlit.app/)**
-
-🔗 **[Source Code](https://github.com/ATHAR-HUSSAIN-2910/Customer-Churn-Prediction)**
-
-</td>
-</tr>
-
-<tr>
-<td width="50%">
-
-## 🏠 House Price Prediction
-
-Regression system comparing multiple classical ML algorithms.
-
-**Models**
-
-`Linear Regression` · `Ridge` · `Lasso` · `Elastic Net`
-
-**Engineering**
-
-* Feature engineering
-* Pipeline architecture
-* ColumnTransformer
-* Cross-validation
-* Hyperparameter tuning
-
-**R² Score:** **0.823**
-
-🔗 **[Live Application](https://athars-house-price-prediction.streamlit.app/)**
-
-🔗 **[Source Code](https://github.com/ATHAR-HUSSAIN-2910/house_price_prediction)**
-
-</td>
-
-<td width="50%">
-
-## 🗄️ Customer Order SQL Project
-
-A structured SQL Server project focused on solving real-world analytical queries.
-
-**Stack**
-
-`SQL Server` `SSMS` `Python` `Pandas` `Faker`
-
-**Dataset**
-
-* 200 customers
-* 40 products
-* 1,484 orders
-* **85 SQL queries**
-
-Covers joins, aggregations, CTEs, window functions and relational analysis.
-
-🔗 **[Source Code](https://github.com/ATHAR-HUSSAIN-2910/Customer-Order-SQL-Project)**
-
-</td>
-</tr>
-</table>
+🔗 [GitHub Repository](https://github.com/ATHAR-HUSSAIN-2910/house_price_prediction) | [Live Application](https://athars-house-price-prediction.streamlit.app/)
 
 ---
 
 # 📊 More Projects
 
-| Project                        | Focus                                | Technologies                             |
-| ------------------------------ | ------------------------------------ | ---------------------------------------- |
-| 🚢 Titanic Model Comparison    | Classification & model comparison    | Scikit-Learn · GridSearchCV · Streamlit  |
-| 🚢 Titanic Survival Prediction | Feature engineering & classification | Python · Logistic Regression · Streamlit |
-| 👥 Customer Segmentation       | Unsupervised learning                | K-Means · PCA · Scikit-Learn             |
-| 🛒 Retail Sales Analysis       | Exploratory & business analysis      | Pandas · NumPy · Matplotlib · Seaborn    |
-| 🔍 LogLens                     | CLI log analysis                     | Python                                   |
+## 7. Customer Order SQL Project
+
+A relational database project built using Microsoft SQL Server for an Indian e-commerce business.
+
+**Dataset:**
+- 200 customers.
+- 40 products.
+- 1,484 orders.
+- 3 relational tables.
+- 85 SQL queries.
+
+**Concepts:** `JOINs` · `CTEs` · `Window Functions` · `Aggregations` · `Database Design` · `Business Analysis`
+
+🔗 [GitHub Repository](https://github.com/ATHAR-HUSSAIN-2910/Customer-Order-SQL-Project)
+
+## 8. Titanic — Comparative Classification Study
+
+Compared multiple classification algorithms to identify the best-performing model for passenger survival prediction.
+
+**Models:** Logistic Regression, Decision Tree, Bagging Classifier, Random Forest.
+
+**Highlights:**
+- Pipeline and ColumnTransformer.
+- GridSearchCV.
+- Evaluation using six classification metrics.
+- Logistic Regression selected as the final model.
+- Streamlit deployment with Joblib serialization.
+
+🔗 [GitHub Repository](https://github.com/ATHAR-HUSSAIN-2910/titanic-survival-model-comparison)
+
+## 9. Retail Sales Data Analysis
+
+An end-to-end data analytics project involving a relational retail dataset.
+
+**Dataset:**
+- 25,000 orders.
+- 3,000 customers.
+- 250 products.
+
+**Key Business Insights:**
+- Office Supplies identified as the most profitable category.
+- Discounts above 30% associated with losses.
+- Germany identified as a top-performing market.
+- Desk and Notebook sub-categories showed premium margins.
+
+**Tech Stack:** `Python` `Pandas` `NumPy` `Matplotlib` `Seaborn` `Jupyter Notebook`
+
+🔗 [GitHub Repository](https://github.com/ATHAR-HUSSAIN-2910/sales_analysis_using_python)
+
+## 10. Titanic Survival Prediction
+
+An end-to-end Logistic Regression project predicting passenger survival.
+
+**Highlights:**
+- Data cleaning and missing value treatment.
+- Exploratory Data Analysis.
+- Feature engineering: FamilySize, IsAlone, and Title extraction.
+- Classification evaluation.
+- Interactive Streamlit deployment.
+
+**Tech Stack:** `Python` `Logistic Regression` `Scikit-Learn` `Streamlit`
+
+🔗 [GitHub Repository](https://github.com/ATHAR-HUSSAIN-2910/Titanic-Survival-Prediction)
+
+## 11. Customer Segmentation Using K-Means
+
+An unsupervised Machine Learning project that groups customers based on annual income and spending behavior.
+
+**Highlights:**
+- Data cleaning and EDA.
+- Outlier analysis using IQR.
+- Feature scaling using StandardScaler.
+- Elbow Method for cluster selection.
+- Silhouette Score for cluster evaluation.
+- Business recommendations based on customer segments.
+
+**Tech Stack:** `Python` `Scikit-Learn` `Pandas` `NumPy` `Matplotlib` `Seaborn`
+
+🔗 [GitHub Repository](https://github.com/ATHAR-HUSSAIN-2910/customer_segmentation_project)
 
 ---
 
 # 🧪 How I Approach Machine Learning
 
-I try to treat ML projects as **engineering problems**, not just model-training exercises.
+I approach Machine Learning projects as engineering problems rather than simply training models.
+
+My typical workflow:
 
 ```text
-                    PROBLEM
-                       │
-                       ▼
-                DATA UNDERSTANDING
-                       │
-                       ▼
-                    EDA
-                       │
-                       ▼
-              FEATURE ENGINEERING
-                       │
-                       ▼
-                PREPROCESSING
-                       │
-                       ▼
+          PROBLEM UNDERSTANDING
+                   |
+                   ▼
+             DATA COLLECTION
+                   |
+                   ▼
+            DATA UNDERSTANDING
+                   |
+                   ▼
+                  EDA
+                   |
+                   ▼
+           FEATURE ENGINEERING
+                   |
+                   ▼
+              PREPROCESSING
+                   |
+                   ▼
               BASELINE MODEL
-                       │
-                       ▼
-             MODEL EXPERIMENTATION
-                       │
-                       ▼
-           CROSS-VALIDATION / TUNING
-                       │
-                       ▼
-                 EVALUATION
-                       │
-                       ▼
+                   |
+                   ▼
+          MODEL EXPERIMENTATION
+                   |
+                   ▼
+          HYPERPARAMETER TUNING
+                   |
+                   ▼
+               EVALUATION
+                   |
+                   ▼
               ERROR ANALYSIS
-                       │
-                       ▼
-                 DEPLOYMENT
-                       │
-                       ▼
-              ITERATE & IMPROVE
+                   |
+                   ▼
+               DEPLOYMENT
+                   |
+                   ▼
+            ITERATE & IMPROVE
 ```
 
 I pay particular attention to:
 
-* Avoiding data leakage
-* Reproducible experiments
-* Proper train/validation/test separation
-* Choosing metrics based on the problem
-* Hyperparameter optimization
-* Model interpretability
-* Deployment
-* Understanding failure cases
+- Preventing data leakage.
+- Reproducible experiments.
+- Proper train, validation, and test separation.
+- Selecting evaluation metrics based on the problem.
+- Hyperparameter optimization.
+- Model interpretability.
+- Understanding model failure cases.
+- Building usable applications around trained models.
 
 ---
 
 # 📈 My Learning Journey
 
 ```text
-Python
-  │
-  ├── NumPy / Pandas
-  │
-  ▼
+Python & SQL
+     |
+     ▼
 Data Analysis
-  │
-  ▼
+     |
+     ▼
 Machine Learning
-  │
-  ├── Regression
-  ├── Classification
-  ├── Ensemble Learning
-  └── Unsupervised Learning
-  │
-  ▼
+     |
+     ├── Regression
+     ├── Classification
+     ├── Ensemble Learning
+     └── Unsupervised Learning
+     |
+     ▼
 Deep Learning
-  │
-  ├── ANN
-  └── CNN
-  │
-  ▼
+     |
+     ├── Artificial Neural Networks
+     └── Convolutional Neural Networks
+     |
+     ▼
 NLP & Transformers
-  │
-  ├── Attention
-  ├── Self-Attention
-  ├── Transformer Architecture
-  └── BERT / Encoder-Decoder Concepts
-  │
-  ▼
+     |
+     ├── Embeddings
+     ├── Attention
+     ├── Self-Attention
+     └── Transformer Architecture
+     |
+     ▼
 Generative AI
-  │
-  ├── Embeddings
-  ├── Vector Search
-  ├── RAG
-  └── LLM Applications
-  │
-  ▼
+     |
+     ├── LLM Applications
+     ├── Vector Search
+     └── RAG
+     |
+     ▼
+Agentic AI
+     |
+     ├── LangGraph
+     ├── Stateful Workflows
+     └── Tool Integration
+     |
+     ▼
 Next Chapter
-  │
-  ├── Fine-Tuning
-  ├── MLOps
-  └── Production AI Systems
+     |
+     ├── Fine-Tuning
+     ├── MLOps
+     └── Production AI Systems
 ```
 
 ---
 
-# 🏗️ Currently Building
+# 🏗️ Currently Exploring
 
-### 🔭 Exploring
+I'm continuously working on improving my understanding of:
 
-* Advanced RAG architectures
-* LLM application development
-* Fine-tuning concepts
-* MLOps
-* Production-oriented ML systems
-
-### 🧩 Improving
-
-* Python problem-solving & programming fundamentals
-* Data Structures & Algorithms
-* ML system design
-* Model evaluation & error analysis
-* Writing cleaner, maintainable ML code
+- Advanced RAG architectures.
+- LLM application development.
+- Agentic AI systems.
+- Fine-tuning concepts.
+- ML system design.
+- MLOps and production workflows.
+- Python problem-solving and programming fundamentals.
+- Data Structures and Algorithms.
+- Writing clean and maintainable code.
 
 ---
 
-# 📚 My Philosophy
+# 💡 My Philosophy
 
-> ### **Understand the abstraction before using the abstraction.**
+> **Understand the abstraction before using the abstraction.**
 
-I don't want to simply know *which library to call*.
+I don't want to simply know which library to call.
 
 I want to understand:
 
-**Why does it work?**
-**What happens underneath?**
-**When does it fail?**
-**How can I improve it?**
+- Why does it work?
+- What happens underneath?
+- When does it fail?
+- How can I improve it?
 
-That mindset influences how I approach everything from a simple ML algorithm to a complete RAG pipeline.
+That mindset influences how I approach everything, from a simple Machine Learning algorithm to a complete agentic AI application.
 
 ---
 
 # 🎯 What I'm Looking For
 
-I'm currently open to:
+I'm currently open to opportunities in:
 
-**Data Science Internships · Machine Learning Internships · AI/ML Internships · ML Engineer Fresher Roles · AI Engineer Fresher Roles**
+**AI Engineer · Machine Learning Engineer · Data Scientist · AI/ML Internships · Machine Learning Internships · Data Science Internships**
 
-I'm especially interested in opportunities where I can work on:
+I'm particularly interested in working on:
 
-`Machine Learning` · `Deep Learning` · `NLP` · `Generative AI` · `RAG` · `AI Systems`
+`Machine Learning` · `Deep Learning` · `NLP` · `Generative AI` · `RAG` · `Agentic AI` · `AI Systems`
 
 ---
 
 # 📫 Let's Connect
 
+I'm always interested in connecting with developers, engineers, and people working on Machine Learning and Artificial Intelligence.
+
 <p align="left">
-
-<a href="mailto:atharhussain2910@gmail.com">
-<img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
-</a>
-
-<a href="https://www.linkedin.com/in/athar-hussain-datascience/">
-<img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
-</a>
-
-<a href="https://athar-hussain-2910.github.io/">
-<img src="https://img.shields.io/badge/Portfolio-Explore-6C63FF?style=for-the-badge&logo=googlechrome&logoColor=white"/>
-</a>
-
+  <a href="mailto:atharhussain2910@gmail.com">
+    <img src="https://img.shields.io/badge/Email-Contact%20Me-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
+  </a>
+  <a href="https://www.linkedin.com/in/athar-hussain-datascience/">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+  </a>
+  <a href="https://athar-hussain-2910.github.io/">
+    <img src="https://img.shields.io/badge/Portfolio-Explore-6C63FF?style=for-the-badge&logo=googlechrome&logoColor=white"/>
+  </a>
 </p>
 
 ---
 
 <p align="center">
 
-### ⭐ If something here helps you, feel free to explore the repositories.
+### ⭐ Thanks for visiting my profile!
 
 **Building. Learning. Experimenting. Improving.**
 
