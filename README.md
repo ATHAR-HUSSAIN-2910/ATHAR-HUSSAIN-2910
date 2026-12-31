@@ -1,28 +1,29 @@
+
 # 👋 Hey, I'm Athar Hussain
 
 ### AI Engineer · Machine Learning Engineer · Data Scientist
 
-\<p align="left">
-&#x20; \<a href="[https://github.com/ATHAR-HUSSAIN-2910](https://github.com/ATHAR-HUSSAIN-2910)">
-&#x20;   \<img src="[https://img.shields.io/badge/GitHub-ATHAR--HUSSAIN--2910-181717?style=for-the-badge&logo=github](https://img.shields.io/badge/GitHub-ATHAR--HUSSAIN--2910-181717?style=for-the-badge\&logo=github)" />
-&#x20; \</a>
-&#x20; \<a href="[https://www.linkedin.com/in/athar-hussain-datascience/](https://www.linkedin.com/in/athar-hussain-datascience/)">
-&#x20;   \<img src="[https://img.shields.io/badge/LinkedIn-Athar%20Hussain-0A66C2?style=for-the-badge&logo=linkedin](https://img.shields.io/badge/LinkedIn-Athar%20Hussain-0A66C2?style=for-the-badge\&logo=linkedin)" />
-&#x20; \</a>
-&#x20; \<a href="[https://athar-hussain-2910.github.io/](https://athar-hussain-2910.github.io/)">
-&#x20;   \<img src="[https://img.shields.io/badge/Portfolio-Explore-6C63FF?style=for-the-badge&logo=googlechrome](https://img.shields.io/badge/Portfolio-Explore-6C63FF?style=for-the-badge\&logo=googlechrome)" />
-&#x20; \</a>
-\</p>
+<p align="left">
+  <a href="https://github.com/ATHAR-HUSSAIN-2910">
+    <img src="https://img.shields.io/badge/GitHub-ATHAR--HUSSAIN--2910-181717?style=for-the-badge&logo=github" />
+  </a>
+  <a href="https://www.linkedin.com/in/athar-hussain-datascience/">
+    <img src="https://img.shields.io/badge/LinkedIn-Athar%20Hussain-0A66C2?style=for-the-badge&logo=linkedin" />
+  </a>
+  <a href="https://athar-hussain-2910.github.io/">
+    <img src="https://img.shields.io/badge/Portfolio-Explore-6C63FF?style=for-the-badge&logo=googlechrome" />
+  </a>
+</p>
 
 > **I don't just train models. I build intelligent systems around them.**
 
-I'm a final-year Computer Science undergraduate focused on **Machine Learning, Deep Learning, Generative AI, and AI Engineering**.
+I'm a Computer Science undergraduate focused on **Machine Learning, Deep Learning, Generative AI, and AI Engineering**.
 
 My journey started with Python, data analysis, and classical machine learning. Over time, I've expanded my work into PyTorch, neural networks, semantic search, Retrieval-Augmented Generation (RAG), and agentic AI applications.
 
-I enjoy understanding what happens behind the abstraction — from data preprocessing and model optimization to vector retrieval, LLM orchestration, multi-agent workflows, and building complete AI applications.
+I enjoy understanding what happens behind the abstraction — from data preprocessing and model optimization to vector retrieval, LLM orchestration, and building complete AI applications.
 
-My goal is to develop intelligent systems that solve practical problems through a combination of machine learning, software engineering, and AI-driven automation.
+My goal is to develop AI systems that solve practical problems through a combination of machine learning, software engineering, and intelligent automation.
 
 ---
 
@@ -34,12 +35,11 @@ I'm particularly interested in the following areas:
 - **Deep Learning:** Artificial Neural Networks, CNNs, PyTorch.
 - **NLP:** Embeddings, Attention, Transformers, Semantic Search.
 - **Generative AI:** LLM Applications, Retrieval-Augmented Generation.
-- **Agentic AI:** LangGraph, Multi-Agent Systems, Stateful Workflows, Tool Integration.
-- **AI Engineering:** AI Application Development, Backend Integration, Evaluation, Deployment.
-- **ML Engineering:** Experimentation, Evaluation, Hyperparameter Optimization, Model Explainability.
-- **LLM Observability:** LangSmith Tracing, Workflow Monitoring, Agent Evaluation.
+- **Agentic AI:** LangGraph, Stateful Workflows, Tool Integration.
+- **AI Engineering:** Retrieval Pipelines, Model Deployment, Application Development.
+- **ML Engineering:** Experimentation, Evaluation, Hyperparameter Optimization.
 
-My technical direction:
+My current technical direction:
 
 **Data Science → Machine Learning → Deep Learning → NLP → Transformers → RAG → Agentic AI → Production AI Systems**
 
@@ -49,16 +49,21 @@ My technical direction:
 
 ### Programming & Data Analysis
 
-\<p>
-&#x20; \<img src="[https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white](https://img.shields.io/badge/Python-3776AB?style=flat-square\&logo=python\&logoColor=white)"/>
-&#x20; \<img src="[https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white](https://img.shields.io/badge/SQL-4479A1?style=flat-square\&logo=postgresql\&logoColor=white)"/>
-&#x20; \<img src="[https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white](https://img.shields.io/badge/NumPy-013243?style=flat-square\&logo=numpy\&logoColor=white)"/>
-&#x20; \<img src="[https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white](https://img.shields.io/badge/Pandas-150458?style=flat-square\&logo=pandas\&logoColor=white)"/>
-\</p>
+<p>
+  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/>
+  <img src="https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white"/>
+  <img src="https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white"/>
+</p>
 
 ### Machine Learning
 
-\<p>   \<img src="[https://img.shields.io/badge/Scikit--Learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white](https://img.shields.io/badge/Scikit--Learn-F7931E?style=flat-square\&logo=scikitlearn\&logoColor=white)"/>   \<img src="[https://img.shields.io/badge/XGBoost-EC4E20?style=flat-square](https://img.shields.io/badge/XGBoost-EC4E20?style=flat-square)"/>   \<img src="[https://img.shields.io/badge/SHAP-000000?style=flat-square](https://img.shields.io/badge/SHAP-000000?style=flat-square)"/> \</p>
+<p>
+  <img src="https://img.shields.io/badge/Scikit--Learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white"/>
+  <img src="https://img.shields.io/badge/XGBoost-EC4E20?style=flat-square"/>
+  <img src="https://img.shields.io/badge/SHAP-000000?style=flat-square"/>
+  <img src="https://img.shields.io/badge/Optuna-3B5998?style=flat-square"/>
+</p>
 
 **Algorithms & Concepts**
 
@@ -70,96 +75,98 @@ My technical direction:
 
 ### Deep Learning & Computer Vision
 
-\<p>   \<img src="[https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square\&logo=pytorch\&logoColor=white)"/>   \<img src="[https://img.shields.io/badge/Torchvision-EE4C2C?style=flat-square](https://img.shields.io/badge/Torchvision-EE4C2C?style=flat-square)"/> \</p>
+<p>
+  <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Torchvision-EE4C2C?style=flat-square"/>
+</p>
 
 `Artificial Neural Networks` · `Convolutional Neural Networks` · `Backpropagation` · `Optimizers` · `Batch Normalization` · `Dropout` · `Data Augmentation`
 
 ### NLP & Transformers
 
-\<p>   \<img src="[https://img.shields.io/badge/Hugging%20Face-FFD21E?style=flat-square&logo=huggingface&logoColor=black](https://img.shields.io/badge/Hugging%20Face-FFD21E?style=flat-square\&logo=huggingface\&logoColor=black)"/> \</p>
+<p>
+  <img src="https://img.shields.io/badge/Hugging%20Face-FFD21E?style=flat-square&logo=huggingface&logoColor=black"/>
+</p>
 
 `NLP` · `Embeddings` · `Attention` · `Self-Attention` · `Transformer Architecture` · `BERT Concepts`
 
 ### Generative AI & Agentic AI
 
-\<p>   \<img src="[https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=chainlink&logoColor=white](https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square\&logo=chainlink\&logoColor=white)"/>   \<img src="[https://img.shields.io/badge/LangGraph-1C3C3C?style=flat-square](https://img.shields.io/badge/LangGraph-1C3C3C?style=flat-square)"/>   \<img src="[https://img.shields.io/badge/FAISS-0467DF?style=flat-square](https://img.shields.io/badge/FAISS-0467DF?style=flat-square)"/>   \<img src="[https://img.shields.io/badge/Groq-F55036?style=flat-square](https://img.shields.io/badge/Groq-F55036?style=flat-square)"/>   \<img src="[https://img.shields.io/badge/Google%20Gemini-8E75B2?style=flat-square&logo=googlegemini&logoColor=white](https://img.shields.io/badge/Google%20Gemini-8E75B2?style=flat-square\&logo=googlegemini\&logoColor=white)"/>   \<img src="[https://img.shields.io/badge/LangSmith-1C3C3C?style=flat-square](https://img.shields.io/badge/LangSmith-1C3C3C?style=flat-square)"/> \</p>
+<p>
+  <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=chainlink&logoColor=white"/>
+  <img src="https://img.shields.io/badge/LangGraph-1C3C3C?style=flat-square"/>
+  <img src="https://img.shields.io/badge/FAISS-0467DF?style=flat-square"/>
+  <img src="https://img.shields.io/badge/Groq-F55036?style=flat-square"/>
+  <img src="https://img.shields.io/badge/Google%20Gemini-8E75B2?style=flat-square&logo=googlegemini&logoColor=white"/>
+  <img src="https://img.shields.io/badge/LangSmith-1C3C3C?style=flat-square"/>
+</p>
 
-`Retrieval-Augmented Generation` · `FAISS` · `Sentence Transformers` · `Semantic Search` · `Vector Retrieval` · `LLM Applications` · `Agentic Workflows` · `Multi-Agent Systems` · `Supervisor Architecture` · `State Management` · `Tool Integration` · `LLM Evaluation`
+`Retrieval-Augmented Generation` · `FAISS` · `Sentence Transformers` · `Semantic Search` · `Vector Retrieval` · `Conversational Retrieval` · `LLM Applications` · `Agentic Workflows` · `State Management` · `Tool Integration` · `LLM Evaluation` · `RAG Evaluation`
 
 ### Backend, Deployment & Development Tools
 
-\<p>   \<img src="[https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square\&logo=streamlit\&logoColor=white)"/>   \<img src="[https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white](https://img.shields.io/badge/FastAPI-009688?style=flat-square\&logo=fastapi\&logoColor=white)"/>   \<img src="[https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square\&logo=postgresql\&logoColor=white)"/>   \<img src="[https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white](https://img.shields.io/badge/Docker-2496ED?style=flat-square\&logo=docker\&logoColor=white)"/>   \<img src="[https://img.shields.io/badge/Render-000000?style=flat-square&logo=render&logoColor=white](https://img.shields.io/badge/Render-000000?style=flat-square\&logo=render\&logoColor=white)"/>   \<img src="[https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white](https://img.shields.io/badge/Git-F05032?style=flat-square\&logo=git\&logoColor=white)"/>   \<img src="[https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=flat-square\&logo=github\&logoColor=white)"/>   \<img src="[https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white](https://img.shields.io/badge/Jupyter-F37626?style=flat-square\&logo=jupyter\&logoColor=white)"/>   \<img src="[https://img.shields.io/badge/VS%20Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white](https://img.shields.io/badge/VS%20Code-007ACC?style=flat-square\&logo=visualstudiocode\&logoColor=white)"/> \</p>
+<p>
+  <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white"/>
+  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white"/>
+  <img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white"/>
+  <img src="https://img.shields.io/badge/VS%20Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white"/>
+</p>
 
 ---
 
 # 🚀 Featured Projects
 
-> **12 end-to-end projects across Machine Learning, Deep Learning, Data Analytics, RAG, and Agentic AI.**
+> **12 end-to-end projects across Agentic AI, RAG, Machine Learning, Deep Learning, and Data Analytics.**
 
 ## ⭐ 1. InsightFlow — Autonomous AI Data Analyst
 
-An autonomous, multi-agent AI data analysis application that transforms CSV datasets into data quality assessments, exploratory analysis, statistical results, interactive visualizations, and AI-generated business insights.
+An autonomous multi-agent AI data analysis application that transforms CSV datasets into data quality assessments, exploratory analysis, statistical results, visualizations, and AI-generated business insights.
 
-Built using **LangGraph Supervisor architecture**, InsightFlow coordinates multiple specialist agents to perform different analytical tasks and generate a consolidated analytical report.
+Built using **FastAPI, Streamlit, LangGraph, and Google Gemini**, InsightFlow uses a Supervisor-based architecture to coordinate specialized analytical agents.
 
-**Tech Stack:** `Python` `LangGraph` `FastAPI` `Streamlit` `Google Gemini` `LangSmith` `Docker` `Render`
-
-**Multi-Agent Architecture:**
-
-- **Supervisor Agent:** Understands analytical requests and coordinates specialist agents.
-- **Data Understanding Agent:** Examines dataset structure, data types, missing values, duplicates, and data quality.
-- **EDA Agent:** Performs exploratory data analysis and generates visual analytical outputs.
-- **Statistical Analysis Agent:** Performs statistical calculations and analytical comparisons.
-- **Insights & Reporting Agent:** Consolidates analytical findings into a structured report.
+**Tech Stack:** `Python` `FastAPI` `Streamlit` `LangGraph` `Google Gemini` `LangSmith` `Pandas` `Matplotlib`
 
 **Key Engineering Highlights:**
 
-- Supervisor-based multi-agent orchestration using LangGraph.
-- Conditional agent routing and coordinated execution.
-- FastAPI backend with Streamlit frontend.
-- Google Gemini integration for intelligent analytical reasoning.
+- Multi-agent architecture using LangGraph.
+- Supervisor agent responsible for workflow coordination and routing.
+- Specialized agents for data understanding, EDA, statistical analysis, and insights reporting.
+- Parallel execution of independent analytical tasks.
 - CSV upload and dataset validation.
-- Data quality assessment and exploratory analysis.
-- Statistical analysis and AI-generated business insights.
-- PDF report generation.
-- Dataset and report management with controlled storage.
-- LangSmith observability for inspecting agent execution, LLM calls, workflow progression, latency, and token usage.
-- Custom evaluation framework for component correctness, Supervisor routing, and generated report quality.
-- Automated regression tests using Pytest.
+- Automated data quality assessment.
+- Exploratory data analysis and statistical computations.
+- AI-generated business insights and PDF reports.
+- FastAPI backend with separate Streamlit frontend.
+- Lightweight evaluation framework for agent outputs and Supervisor routing.
+- LangSmith tracing for execution observability.
 
 **Evaluation Results:**
 
-| Evaluation Component    |       Result |
-| ----------------------- | -----------: |
-| Component Evaluation    | 10/10 (100%) |
-| Supervisor Routing      | 15/15 (100%) |
-| Routing Accuracy        |         100% |
-| Routing Precision       |         100% |
-| Routing Recall          |         100% |
-| Routing F1 Score        |         100% |
-| LLM Judge Overall Score |        4.4/5 |
+| Evaluation Component | Result |
+|---|---:|
+| Component Evaluation | 10/10 — 100% |
+| Supervisor Routing | 15/15 — 100% |
+| Routing Accuracy | 100% |
+| Routing Precision | 100% |
+| Routing Recall | 100% |
+| Routing F1 Score | 100% |
+| LLM Judge Overall Score | 4.4/5 |
 
 **LLM Judge Breakdown:**
 
-| Evaluation Dimension | Score |
-| -------------------- | ----: |
-| Correctness          |   5/5 |
-| Relevance            |   5/5 |
-| Evidence Grounding   |   5/5 |
-| Completeness         |   4/5 |
-| Actionability        |   3/5 |
-
-The evaluation was performed using `ecommerce_sales.csv` containing 300 rows and 12 columns. LLM judge scores are model-generated assessments rather than ground-truth measurements.
-
-**Deployment:**
-
-- Frontend: Render
-- Backend: Render
-- Observability: LangSmith
+| Dimension | Score |
+|---|---:|
+| Correctness | 5/5 |
+| Relevance | 5/5 |
+| Evidence Grounding | 5/5 |
+| Completeness | 4/5 |
+| Actionability | 3/5 |
 
 🔗 [GitHub Repository](https://github.com/ATHAR-HUSSAIN-2910/insightflow-autonomous-ai-data-analyst) | [Live Application](https://insightflow-frontend-nuk1.onrender.com/)
-
----
 
 ## ⭐ 2. ShopAssist AI — Agentic Customer Support
 
@@ -200,8 +207,8 @@ Combines semantic search, vector retrieval, conversational question rewriting, a
 
 **Evaluation:**
 
-- Easy evaluation: 100% Hit\@3.
-- Hard evaluation: 85% Hit\@3.
+- Easy evaluation: 100% Hit@3.
+- Hard evaluation: 85% Hit@3.
 - False positive rate: 0% in both evaluation sets.
 
 🔗 [GitHub Repository](https://github.com/ATHAR-HUSSAIN-2910/machine-learning-rag) | [Live Application](https://athars-ml-rag-application.streamlit.app/)
@@ -224,9 +231,12 @@ An end-to-end Deep Learning project using a custom Artificial Neural Network to 
 
 **Results:**
 
-| Metric  | Result |
-| ------- | -----: |
+| Metric | Result |
+|---|---:|
 | ROC-AUC | 0.8309 |
+| Recall | 89.36% |
+| F1 Score | 77.57% |
+| Optimized Threshold | 0.40 |
 
 🔗 [GitHub Repository](https://github.com/ATHAR-HUSSAIN-2910/diabetes-ann-pytorch) | [Live Application](https://athars-diabetes-ann-pytorch.streamlit.app/)
 
@@ -248,9 +258,9 @@ A computer vision project implementing a custom Convolutional Neural Network usi
 
 **Results:**
 
-| Metric         | Result |
-| -------------- | -----: |
-| Test Accuracy  | 77.22% |
+| Metric | Result |
+|---|---:|
+| Test Accuracy | 77.22% |
 | Macro F1 Score | 0.7719 |
 
 🔗 [GitHub Repository](https://github.com/ATHAR-HUSSAIN-2910/cifar10-cnn-pytorch)
@@ -274,10 +284,10 @@ Compared multiple classification algorithms and used SHAP to understand the fact
 
 **Results:**
 
-| Metric   | Result |
-| -------- | -----: |
-| Accuracy |  79.7% |
-| ROC-AUC  |  0.848 |
+| Metric | Result |
+|---|---:|
+| Accuracy | 79.7% |
+| ROC-AUC | 0.848 |
 
 🔗 [GitHub Repository](https://github.com/ATHAR-HUSSAIN-2910/Customer-Churn-Prediction) | [Live Application](https://athars-customer-churn-prediction.streamlit.app/)
 
@@ -405,40 +415,40 @@ My typical workflow:
           PROBLEM UNDERSTANDING
                    |
                    ▼
-              DATA COLLECTION
+             DATA COLLECTION
                    |
                    ▼
-             DATA UNDERSTANDING
+            DATA UNDERSTANDING
                    |
                    ▼
                   EDA
                    |
                    ▼
-            FEATURE ENGINEERING
+           FEATURE ENGINEERING
                    |
                    ▼
-               PREPROCESSING
+              PREPROCESSING
                    |
                    ▼
-               BASELINE MODEL
+              BASELINE MODEL
                    |
                    ▼
-           MODEL EXPERIMENTATION
+          MODEL EXPERIMENTATION
                    |
                    ▼
-           HYPERPARAMETER TUNING
+          HYPERPARAMETER TUNING
                    |
                    ▼
-                EVALUATION
+               EVALUATION
                    |
                    ▼
-               ERROR ANALYSIS
+              ERROR ANALYSIS
                    |
                    ▼
-                DEPLOYMENT
+               DEPLOYMENT
                    |
                    ▼
-             ITERATE & IMPROVE
+            ITERATE & IMPROVE
 ```
 
 I pay particular attention to:
@@ -451,50 +461,6 @@ I pay particular attention to:
 - Model interpretability.
 - Understanding model failure cases.
 - Building usable applications around trained models.
-
-### How I Approach Agentic AI Systems
-
-For AI applications, my engineering workflow extends beyond generating LLM responses.
-
-```text
-           USER INPUT
-                |
-                ▼
-         INPUT VALIDATION
-                |
-                ▼
-        SUPERVISOR / ROUTER
-                |
-                ▼
-        SPECIALIST AGENTS
-                |
-                ▼
-        TOOL / DATA EXECUTION
-                |
-                ▼
-        RESULT CONSOLIDATION
-                |
-                ▼
-        EVALUATION & VALIDATION
-                |
-                ▼
-          FINAL RESPONSE
-                |
-                ▼
-       OBSERVABILITY & TRACING
-```
-
-I focus on:
-
-- Clear agent responsibilities.
-- Controlled workflow orchestration.
-- Reliable tool integration.
-- State management.
-- Correctness of intermediate outputs.
-- Agent routing evaluation.
-- LLM response quality.
-- Observability and debugging.
-- Testing and regression evaluation.
 
 ---
 
@@ -539,26 +505,14 @@ Generative AI
 Agentic AI
      |
      ├── LangGraph
-     ├── Multi-Agent Systems
      ├── Stateful Workflows
-     ├── Tool Integration
-     └── Agent Evaluation
-     |
-     ▼
-AI Engineering
-     |
-     ├── FastAPI
-     ├── Docker
-     ├── LangSmith
-     ├── LLM Observability
-     └── AI Application Deployment
+     └── Tool Integration
      |
      ▼
 Next Chapter
      |
-     ├── Advanced Agent Evaluation
+     ├── Fine-Tuning
      ├── MLOps
-     ├── CI/CD
      └── Production AI Systems
 ```
 
@@ -570,13 +524,13 @@ I'm continuously working on improving my understanding of:
 
 - Advanced RAG architectures.
 - LLM application development.
-- Agentic AI systems and multi-agent orchestration.
-- Agent and LLM evaluation.
+- Agentic AI systems.
+- Fine-tuning concepts.
 - ML system design.
 - MLOps and production workflows.
 - Python problem-solving and programming fundamentals.
 - Data Structures and Algorithms.
-- Writing clean, maintainable, and scalable code.
+- Writing clean and maintainable code.
 
 ---
 
@@ -601,11 +555,11 @@ That mindset influences how I approach everything, from a simple Machine Learnin
 
 I'm currently open to opportunities in:
 
-**AI Engineer · Machine Learning Engineer · Generative AI Engineer · Agentic AI Engineer · Data Scientist · AI/ML Internships · Machine Learning Internships**
+**AI Engineer · Machine Learning Engineer · Generative AI Engineer · Data Scientist · AI/ML Internships · Machine Learning Internships · Data Science Internships**
 
 I'm particularly interested in working on:
 
-`Machine Learning` · `Deep Learning` · `NLP` · `Generative AI` · `RAG` · `Agentic AI` · `Multi-Agent Systems` · `AI Engineering`
+`Machine Learning` · `Deep Learning` · `NLP` · `Generative AI` · `RAG` · `Agentic AI` · `AI Systems`
 
 ---
 
@@ -613,24 +567,24 @@ I'm particularly interested in working on:
 
 I'm always interested in connecting with developers, engineers, and people working on Machine Learning and Artificial Intelligence.
 
-\<p align="left">
-&#x20; \<a href="mailto\:atharhussain2910\@gmail.com">
-&#x20;   \<img src="[https://img.shields.io/badge/Email-Contact%20Me-D14836?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-Contact%20Me-D14836?style=for-the-badge\&logo=gmail\&logoColor=white)"/>
-&#x20; \</a>
-&#x20; \<a href="[https://www.linkedin.com/in/athar-hussain-datascience/](https://www.linkedin.com/in/athar-hussain-datascience/)">
-&#x20;   \<img src="[https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)"/>
-&#x20; \</a>
-&#x20; \<a href="[https://athar-hussain-2910.github.io/](https://athar-hussain-2910.github.io/)">
-&#x20;   \<img src="[https://img.shields.io/badge/Portfolio-Explore-6C63FF?style=for-the-badge&logo=googlechrome&logoColor=white](https://img.shields.io/badge/Portfolio-Explore-6C63FF?style=for-the-badge\&logo=googlechrome\&logoColor=white)"/>
-&#x20; \</a>
-\</p>
+<p align="left">
+  <a href="mailto:atharhussain2910@gmail.com">
+    <img src="https://img.shields.io/badge/Email-Contact%20Me-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
+  </a>
+  <a href="https://www.linkedin.com/in/athar-hussain-datascience/">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+  </a>
+  <a href="https://athar-hussain-2910.github.io/">
+    <img src="https://img.shields.io/badge/Portfolio-Explore-6C63FF?style=for-the-badge&logo=googlechrome&logoColor=white"/>
+  </a>
+</p>
 
 ---
 
-\<p align="center">
+<p align="center">
 
 ### ⭐ Thanks for visiting my profile!
 
 **Building. Learning. Experimenting. Improving.**
 
-\</p>
+</p>
